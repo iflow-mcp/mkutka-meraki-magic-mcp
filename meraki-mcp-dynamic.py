@@ -788,5 +788,11 @@ async def clear_cached_files(older_than_hours: int = 24) -> str:
         }, indent=2)
 
 # Execute and return the stdio output
-if __name__ == "__main__":
+
+def main():
+    """Main entry point for the MCP server"""
     mcp.run()
+
+if __name__ == "__main__":
+    main()
+
